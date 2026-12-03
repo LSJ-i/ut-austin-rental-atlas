@@ -654,5 +654,35 @@
         "after": "2028-08-01"
       }
     }
+  },
+  {
+    "id": "urbanchoice-134",
+    "name": "UT PRE-LEASE: North Campus house, 2014 construction, custom kitchen, across from the UT Red River Shuttle",
+    "at": "2026-12-03T07:47:29+00:00",
+    "fields": {
+      "rent": {
+        "before": 7800.0,
+        "after": 8100.0
+      },
+      "availableFrom": {
+        "before": "2027-08-07",
+        "after": "2028-08-07"
+      }
+    }
+  },
+  {
+    "id": "urbanchoice-657",
+    "name": "",
+    "at": "2026-12-03T07:47:29+00:00",
+    "fields": {
+      "status": {
+        "before": "future",
+        "after": "needs-confirmation"
+      },
+      "availableFrom": {
+        "before": "2028-08-03",
+        "after": null
+      }
+    }
   }
 ]
