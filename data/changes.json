@@ -699,5 +699,39 @@
         "after": "2029-08-01"
       }
     }
+  },
+  {
+    "id": "westside-4",
+    "name": "Studio Apartment at West Downtown",
+    "at": "2026-12-08T02:16:40+00:00",
+    "fields": {
+      "status": {
+        "before": "available",
+        "after": "future"
+      },
+      "availableFrom": {
+        "before": "2026-11-11",
+        "after": "2027-01-08"
+      }
+    }
+  },
+  {
+    "id": "urbanchoice-207",
+    "name": "UT PRE-LEASE : 6 Bed / 3 Bath - Spacious bedrooms, North of UT",
+    "at": "2026-12-08T02:16:40+00:00",
+    "fields": {
+      "rent": {
+        "before": 7200.0,
+        "after": 7500.0
+      },
+      "status": {
+        "before": "unavailable",
+        "after": "future"
+      },
+      "availableFrom": {
+        "before": "2026-10-16",
+        "after": "2028-08-07"
+      }
+    }
   }
 ]
